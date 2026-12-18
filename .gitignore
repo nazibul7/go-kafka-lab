@@ -1,0 +1,21 @@
+# Go
+*.exe
+*.test
+*.out
+/vendor/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
